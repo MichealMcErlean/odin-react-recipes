@@ -1,0 +1,12 @@
+.frame {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: min-content min-content min-content;
+  justify-items: center;
+  align-items: center;
+  height: 100%;
+  gap: 20px;
+  font-size: clamp(1.2rem, 1.2rem + 2vw, 1.8rem);
+  text-align: center;
+  padding: 10px;
+}

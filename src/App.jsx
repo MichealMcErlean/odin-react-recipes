@@ -7,9 +7,17 @@ function App() {
   return (
     <div id="recipeFrame">
       <div id="sidebar">
-        <Link to='/recipe-honey-mustard-chicken'>Greek Honey Mustard Chicken With Potatoes</Link>
-        <Link to='/recipe-grilled-cheese-sandwich'>Grilled Cheese Sandwich</Link>
-        <Link to='recipe-dr-pepper-cake'>Dr Pepper Sheet Cake</Link>
+        <ul>
+          <li>
+            <Link to='/recipe-honey-mustard-chicken'>Greek Honey Mustard Chicken With Potatoes</Link>
+          </li>
+          <li>
+            <Link to='/recipe-grilled-cheese-sandwich'>Grilled Cheese Sandwich</Link>
+          </li>
+          <li>
+            <Link to='recipe-dr-pepper-cake'>Dr Pepper Sheet Cake</Link>
+          </li>
+        </ul>
       </div>
       <div id="recipe">
         <Outlet />
